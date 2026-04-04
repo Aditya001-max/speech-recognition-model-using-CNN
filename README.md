@@ -51,7 +51,7 @@ Based on the Wav2Letter model developed at Facebook AI Research (https://github.
 
 This Python application converts **human voice into text** using a **Convolutional Neural Network (CNN)** trained with **TensorFlow**.  
 Unlike traditional Hidden Markov Models (HMM) that rely on phonemes, this project uses **grapheme-based training** (letters directly).  
-It was developed as part of a **Senior Capstone Project** at **Youngstown State University**.
+
 
 ---
 
